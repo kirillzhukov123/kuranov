@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kuranov/static/css/main.f850a83b.css",
+    "main.js": "/kuranov/static/js/main.f23fc940.js",
+    "index.html": "/kuranov/index.html",
+    "main.f850a83b.css.map": "/kuranov/static/css/main.f850a83b.css.map",
+    "main.f23fc940.js.map": "/kuranov/static/js/main.f23fc940.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f850a83b.css",
+    "static/js/main.f23fc940.js"
+  ]
+}
